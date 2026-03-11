@@ -3,3 +3,10 @@ __pycache__/
 *.pyc
 node_modules/
 .env
+
+# Large model files
+model/saved_model/*.pt
+*.pt
+
+# Large data files
+model/data/*.csv
